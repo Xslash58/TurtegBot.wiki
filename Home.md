@@ -1,1 +1,19 @@
 Welcome to the TurtegBot wiki!
+
+## Available commands:
+
+### Economy
+
+* <a href="https://github.com/Xslash58/TurtegBot/wiki/turtle">turtle</a>
+* <a href="https://github.com/Xslash58/TurtegBot/wiki/turtles">turtles</a>
+* <a href="https://github.com/Xslash58/TurtegBot/wiki/cooldownreset">cooldownreset</a>
+
+### Moderation
+* <a href="https://github.com/Xslash58/TurtegBot/wiki/pyramid">pyramid</a>
+
+### Misc
+* <a href="https://github.com/Xslash58/TurtegBot/wiki/join">join</a>
+* <a href="https://github.com/Xslash58/TurtegBot/wiki/part">part</a>
+* <a href="https://github.com/Xslash58/TurtegBot/wiki/ping">ping</a>
+* <a href="https://github.com/Xslash58/TurtegBot/wiki/help">help</a>
+* <a href="https://github.com/Xslash58/TurtegBot/wiki/uptime">uptime</a>
