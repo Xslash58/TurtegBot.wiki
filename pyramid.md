@@ -4,5 +4,5 @@ Make a pyramid out of text!
 ## Usage
 #pyramid (size: integer) (text: string)
 
-## Require role
+## Required role
 Moderator, Broadcaster
