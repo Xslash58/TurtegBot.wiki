@@ -11,6 +11,7 @@ Welcome to the TurtegBot wiki!
 ### Moderation
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/pyramid">pyramid</a>
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/spam">spam</a>
+* <a href="https://github.com/Xslash58/TurtegBot/wiki/language">language</a>
 
 ### Misc
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/join">join</a>
