@@ -16,6 +16,7 @@ Welcome to the TurtegBot wiki!
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/disable">disable</a>
 
 ### Misc
+* <a href="https://github.com/Xslash58/TurtegBot/wiki/google">google</a>
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/join">join</a>
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/part">part</a>
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/ping">ping</a>
