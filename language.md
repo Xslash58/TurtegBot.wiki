@@ -10,7 +10,7 @@ Moderator, Broadcaster
 ## Aliases
 lang
 
-##Available languages
+## Available languages
 
 * en-US
 * pl-PL
