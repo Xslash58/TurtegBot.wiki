@@ -17,6 +17,10 @@ Welcome to the TurtegBot wiki!
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/dinkdonk">dinkdonk</a>
 
 ### Misc
+* <a href="https://github.com/Xslash58/TurtegBot/wiki/founders">founders</a>
+* <a href="https://github.com/Xslash58/TurtegBot/wiki/mods">mods</a>
+* <a href="https://github.com/Xslash58/TurtegBot/wiki/vips">vips</a>
+* <a href="https://github.com/Xslash58/TurtegBot/wiki/follows">follows</a>
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/random">random</a>
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/google">google</a>
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/join">join</a>
