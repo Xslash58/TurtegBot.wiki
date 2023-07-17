@@ -1,5 +1,3 @@
-Welcome to the TurtegBot wiki!
-
 ## Available commands:
 
 ### Economy
