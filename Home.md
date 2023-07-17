@@ -14,6 +14,7 @@ Welcome to the TurtegBot wiki!
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/language">language</a>
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/enable">enable</a>
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/disable">disable</a>
+* <a href="https://github.com/Xslash58/TurtegBot/wiki/dinkdonk">dinkdonk</a>
 
 ### Misc
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/random">random</a>
