@@ -15,6 +15,7 @@
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/dinkdonk">dinkdonk</a>
 
 ### Misc
+* <a href="https://github.com/Xslash58/TurtegBot/wiki/afk">afk</a>
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/founders">founders</a>
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/mods">mods</a>
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/vips">vips</a>
@@ -29,5 +30,6 @@
 
 ### Bot staff (These commands are reserved for global bot staff only and are unavailable for channel moderators)
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/gblock">gblock</a>
+* <a href="https://github.com/Xslash58/TurtegBot/wiki/gannounce">gannounce</a>
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/join-staff">join</a>
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/part-staff">part</a>
