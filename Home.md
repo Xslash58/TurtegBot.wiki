@@ -26,3 +26,8 @@
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/ping">ping</a>
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/help">help</a>
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/uptime">uptime</a>
+
+## Bot staff (These commands are reserved for global bot staff only and are unavailable for channel moderators)
+* <a href="https://github.com/Xslash58/TurtegBot/wiki/gblock">gblock</a>
+* <a href="https://github.com/Xslash58/TurtegBot/wiki/join-staff">join</a>
+* <a href="https://github.com/Xslash58/TurtegBot/wiki/part-staff">part</a>
