@@ -5,4 +5,4 @@ Send a message to all channels where TurtegBot is joined.
 #gannounce (text)
 
 ## Required role
-Bot Staff (power: 10)
+Bot Developer (power: 10)
