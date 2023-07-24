@@ -5,7 +5,8 @@
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/turtle">turtle</a>
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/turtles">turtles</a>
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/cooldownreset">cooldownreset</a>
-* <a href="https://github.com/Xslash58/TurtegBot/wiki/turtle">turtle</a>
+* <a href="https://github.com/Xslash58/TurtegBot/wiki/give">give</a>
+* <a href="https://github.com/Xslash58/TurtegBot/wiki/bet">bet</a>
 
 ### Moderation
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/pyramid">pyramid</a>
