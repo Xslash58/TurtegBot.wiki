@@ -16,6 +16,10 @@
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/disable">disable</a>
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/dinkdonk">dinkdonk</a>
 
+### 7TV
+* <a href="https://github.com/Xslash58/TurtegBot/wiki/7tv-add">add</a>
+* <a href="https://github.com/Xslash58/TurtegBot/wiki/7tv-remove">remove</a>
+
 ### Misc
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/afk">afk</a>
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/pingme">pingme</a>
