@@ -11,6 +11,7 @@
 ### Moderation
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/pyramid">pyramid</a>
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/spam">spam</a>
+* <a href="https://github.com/Xslash58/TurtegBot/wiki/fill">fill</a>
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/language">language</a>
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/enable">enable</a>
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/disable">disable</a>
