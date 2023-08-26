@@ -39,6 +39,7 @@
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/about">about</a>
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/poduszkowiec">poduszkowiec</a>
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/role">role</a>
+* <a href="https://github.com/Xslash58/TurtegBot/wiki/report">report</a>
 
 ### Bot staff (These commands are reserved for global bot staff only and are unavailable for channel moderators)
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/gblock">gblock</a>
@@ -47,3 +48,4 @@
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/join-staff">join</a>
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/part-staff">part</a>
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/reload">reload</a>
+* <a href="https://github.com/Xslash58/TurtegBot/wiki/whatbanned">whatbanned</a>
