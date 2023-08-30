@@ -22,6 +22,7 @@
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/remove-(7TV)">remove</a>
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/yoink-(7TV)">yoink</a>
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/alias-(7TV)">alias</a>
+* <a href="https://github.com/Xslash58/TurtegBot/wiki/editor-(7TV)">editor</a>
 
 ### Misc
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/afk">afk</a>
@@ -41,6 +42,9 @@
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/poduszkowiec">poduszkowiec</a>
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/role">role</a>
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/report">report</a>
+* <a href="https://github.com/Xslash58/TurtegBot/wiki/inspireme">inspireme</a>
+* <a href="https://github.com/Xslash58/TurtegBot/wiki/cat">cat</a>
+* <a href="https://github.com/Xslash58/TurtegBot/wiki/dog">dog</a>
 
 ### Bot staff (These commands are reserved for global bot staff only and are unavailable for channel moderators)
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/gblock">gblock</a>
