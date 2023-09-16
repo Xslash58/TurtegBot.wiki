@@ -46,7 +46,6 @@
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/inspireme">inspireme</a>
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/cat">cat</a>
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/dog">dog</a>
-* <a href="https://github.com/Xslash58/TurtegBot/wiki/recover">recover</a>
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/eval">calc</a>
 
 ### Bot staff (These commands are reserved for global bot staff only and are unavailable for channel moderators)
