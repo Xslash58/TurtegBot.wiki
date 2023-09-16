@@ -1,3 +1,5 @@
+<h2><a href="https://github.com/Xslash58/TurtegBot/wiki/Commands-Chart">Chart view</a></h2>
+
 ## Available commands:
 
 ### Economy
