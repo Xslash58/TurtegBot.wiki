@@ -28,3 +28,29 @@
 | alias | | Aliases an emote from the specified, case-sensitive text. You have to add "turtegbot" as a 7TV editor. | #alias (emote) (newName) | 7TV Editor (7TV) |
 | editor | | Adds or removes someone as a 7TV editor. | #editor (add/remove) (username) | 7TV Editor (7TV) |
 | cosmetics | | Shows all of the specified user 7TV cosmetics | #cosmetics (username) | 0 |
+
+# Misc
+| Command | Aliases | Description | Usage | Required power |
+| --- | --- | -------- | ----- | -- |
+| afk | | Start your AFK status with a reason if you wish. Your status will automatically end if you send any message in a chat where TurtegBot is active. | #afk [reason] | 0 |
+| pingme | | | | 0 |
+| founders | | Check channel founders | #founders [channel] | 0 |
+| mods | | Check channel moderators | #mods [channel] | 0 |
+| vips | | Check channel VIPs | #vips [channel] | 0 |
+| follows | | Check channel follows | #follows [channel] | 0 |
+| random | | Let the bot choose a random option! options have to be separated with '\|' <br> Example: #random option 1\|option 2\|option 3 | #random (options) | 0 |
+| google | | Search google! (returns google search URL) | #google (query) | 0 |
+| join | | Add bot to your channel! | #join | 0 |
+| part | leave | Remove the bot from your channel. Goodbye! | #part | 0 |
+| ping | | Check if the bot is working. | #ping | 0 |
+| pong | | pong | #pong | 0 |
+| help | | | | 0 |
+| uptime | |  | | 0 |
+| about | bot | About the bot | #about | 0 |
+| poduszkowiec | | GIGACHAD | #poduszkowiec | 0 |
+| role | | Displays user role/power in Channel and Global(bot) context | #role [username] | 0 |
+| report | | This command can be used to report various issues with Turtegbot. Don't hesitate to use it! | #report (message) | 0 |
+| inspireme | | | | 0 |
+| cat | | | | 0 |
+| dog | | | | 0 |
+| calc | | | | 0 |
