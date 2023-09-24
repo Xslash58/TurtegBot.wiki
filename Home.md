@@ -26,6 +26,7 @@
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/alias-(7TV)">alias</a>
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/editor-(7TV)">editor</a>
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/cosmetics-(7TV)">cosmetics</a>
+* <a href="https://github.com/Xslash58/TurtegBot/wiki/search-(7TV)">search</a>
 
 ### Misc
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/afk">afk</a>
