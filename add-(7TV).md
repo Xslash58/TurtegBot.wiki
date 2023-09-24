@@ -12,6 +12,7 @@ Searches and adds an emote from the specified, case-sensitive text. You have to 
 - #personaluse
 - #zerowidth
 - #aspectratio:WIDTH:HEIGHT:TOLERANCE
+
 By default #exactmatch and #casesensitive are enabled. Using any filter will reset the default filters. If you want to search without any filters use #reset
 
 ## Required role
