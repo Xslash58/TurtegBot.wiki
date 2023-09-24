@@ -1,8 +1,8 @@
 ## Description
-Searches and adds an emote from the specified, case-sensitive text. You have to add "turtegbot" as a 7TV editor.
+Bulk searches and adds emotes from the specified, case-sensitive texts. You have to add "turtegbot" as a 7TV editor.
 
 ## Usage
-#add (emote name) [Search Filters]
+#add (emote) [emote] [...] [Search Filters]
 
 ## Supported Search Filters
 - #animated
