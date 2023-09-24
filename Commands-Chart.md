@@ -22,12 +22,13 @@
 # 7TV
 | Command | Aliases | Description | Example | Required power |
 | --- | --- | -------- | ----- | -- |
-| add | | Searches and adds an emote from the specified, case-sensitive text. You have to add "turtegbot" as a 7TV editor. | #add (emote name) | 7TV Editor (7TV) |
+| add | | Bulk searches and adds emotes from the specified, case-sensitive texts. You have to add "turtegbot" as a 7TV editor. | #add (emote) [emote] [...] [Search Filters] | 7TV Editor (7TV) |
 | remove | | Bulk removes emotes from the specified, case-sensitive text. You have to add "turtegbot" as a 7TV editor. | #remove (emote) [emote] [...] | 7TV Editor (7TV) |
 | yoink | | Adds specified emotes from another channel. | #yoink (emote) [emote] [...] #(channel) | 7TV Editor (7TV) |
 | alias | | Aliases an emote from the specified, case-sensitive text. You have to add "turtegbot" as a 7TV editor. | #alias (emote) (newName) | 7TV Editor (7TV) |
 | editor | | Adds or removes someone as a 7TV editor. | #editor (add/remove) (username) | 7TV Editor (7TV) |
 | cosmetics | | Shows all of the specified user 7TV cosmetics | #cosmetics (username) | 0 |
+| search | | Searches and displays 10 first emotes from the specified parameters. | #search (emote name) [Search Filters] | 7TV Editor (7TV) |
 
 # Misc
 | Command | Aliases | Description | Usage | Required power |
