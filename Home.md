@@ -1,5 +1,3 @@
-<h2><a href="https://github.com/Xslash58/TurtegBot/wiki/Commands-Chart">[<b>*NEW*</b>] Chart view</a></h2>
-
 ## Available commands:
 
 ### Economy
@@ -9,7 +7,8 @@
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/cooldownreset">cooldownreset</a>
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/give">give</a>
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/bet">bet</a>
-* <a href="https://github.com/Xslash58/TurtegBot/wiki/bet">bet</a>
+* <a href="https://github.com/Xslash58/TurtegBot/wiki/leaderboard">leaderboard</a>
+* <a href="https://github.com/Xslash58/TurtegBot/wiki/loserboard">loserboard</a>
 
 ### Moderation
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/pyramid">pyramid</a>
@@ -19,6 +18,8 @@
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/enable">enable</a>
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/disable">disable</a>
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/dinkdonk">dinkdonk</a>
+* <a href="https://github.com/Xslash58/TurtegBot/wiki/ban">ban</a>
+* <a href="https://github.com/Xslash58/TurtegBot/wiki/unban">unban</a>
 
 ### 7TV
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/add-(7TV)">add</a>
@@ -28,6 +29,7 @@
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/editor-(7TV)">editor</a>
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/cosmetics-(7TV)">cosmetics</a>
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/search-(7TV)">search</a>
+* <a href="https://github.com/Xslash58/TurtegBot/wiki/previewcosmetic-(7TV)">previewcosmetic</a>
 
 ### Misc
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/afk">afk</a>
@@ -51,6 +53,16 @@
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/cat">cat</a>
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/dog">dog</a>
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/eval">calc</a>
+* <a href="https://github.com/Xslash58/TurtegBot/wiki/percent">percent</a>
+* <a href="https://github.com/Xslash58/TurtegBot/wiki/qr">qr</a>
+* <a href="https://github.com/Xslash58/TurtegBot/wiki/recover">recover</a>
+* <a href="https://github.com/Xslash58/TurtegBot/wiki/optout">optout</a>
+* <a href="https://github.com/Xslash58/TurtegBot/wiki/unoptout">unoptout</a>
+* <a href="https://github.com/Xslash58/TurtegBot/wiki/emotes">emotes</a>
+* <a href="https://github.com/Xslash58/TurtegBot/wiki/user">user</a>
+* <a href="https://github.com/Xslash58/TurtegBot/wiki/accountage">accountage</a>
+* <a href="https://github.com/Xslash58/TurtegBot/wiki/title">title</a>
+* <a href="https://github.com/Xslash58/TurtegBot/wiki/followage">followage</a>
 
 ### Bot staff (These commands are reserved for global bot staff only and are unavailable for channel moderators)
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/gblock">gblock</a>
