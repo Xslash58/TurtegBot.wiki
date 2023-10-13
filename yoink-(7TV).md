@@ -1,6 +1,6 @@
 ## Description
 Adds specified emotes from another channel.<br>
-'#autoalias' will automatically alias emote
+'#autoalias' will automatically alias emotes
 
 ## Usage
 #yoink (emote) [emote] [...] #(channel) [#autoalias]
