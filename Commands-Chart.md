@@ -1,3 +1,5 @@
+# [WARNING] This view is outdated.
+
 # Economy
 | Command | Aliases | Description | Example | Required power |
 | --- | --- | -------- | ----- | -- |
