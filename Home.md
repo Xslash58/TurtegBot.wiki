@@ -32,6 +32,7 @@
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/previewcosmetic-(7TV)">previewcosmetic</a>
 
 ## ❓Support
+* <a href="https://github.com/Xslash58/TurtegBot/wiki/prefix">prefix</a>
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/report">report</a>
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/suggest">suggest</a>
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/join">join</a>
