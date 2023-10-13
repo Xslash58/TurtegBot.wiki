@@ -51,17 +51,18 @@
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/qr">qr</a>
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/optout">optout</a>
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/unoptout">unoptout</a>
+* <a href="https://github.com/Xslash58/TurtegBot/wiki/recover">recover</a>
+* <a href="https://github.com/Xslash58/TurtegBot/wiki/ping">ping</a>
+* <a href="https://github.com/Xslash58/TurtegBot/wiki/help">help</a>
+* <a href="https://github.com/Xslash58/TurtegBot/wiki/uptime">uptime</a>
+* <a href="https://github.com/Xslash58/TurtegBot/wiki/about">about</a>
+
 ## <img src="https://cdn.frankerfacez.com/emote/218530/4" width="28" height="24"> Data Commands
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/founders">founders</a>
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/mods">mods</a>
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/vips">vips</a>
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/follows">follows</a>
-* <a href="https://github.com/Xslash58/TurtegBot/wiki/ping">ping</a>
-* <a href="https://github.com/Xslash58/TurtegBot/wiki/help">help</a>
-* <a href="https://github.com/Xslash58/TurtegBot/wiki/uptime">uptime</a>
-* <a href="https://github.com/Xslash58/TurtegBot/wiki/about">about</a>
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/role">role</a>
-* <a href="https://github.com/Xslash58/TurtegBot/wiki/recover">recover</a>
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/emotes">emotes</a>
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/user">user</a>
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/accountage">accountage</a>
