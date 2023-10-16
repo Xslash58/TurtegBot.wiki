@@ -12,5 +12,6 @@ lang
 
 ## Available languages
 
-* en-US
-* pl-PL
+* en-US (English)
+* pl-PL (Polish)
+* uk-UA (Ukrainian)
