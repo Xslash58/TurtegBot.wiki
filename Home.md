@@ -31,6 +31,7 @@
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/cosmetics-(7TV)">cosmetics</a>
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/search-(7TV)">search</a>
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/previewcosmetic-(7TV)">previewcosmetic</a>
+* <a href="https://github.com/Xslash58/TurtegBot/wiki/7tvemotes">7tvemotes</a>
 
 ## ❓Support
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/report">report</a>
@@ -57,6 +58,7 @@
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/help">help</a>
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/uptime">uptime</a>
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/about">about</a>
+* <a href="https://github.com/Xslash58/TurtegBot/wiki/randomline">randomline</a>
 
 ## <img src="https://cdn.frankerfacez.com/emote/218530/4" width="28" height="24"> Data Commands
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/founders">founders</a>
