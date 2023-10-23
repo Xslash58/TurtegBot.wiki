@@ -32,6 +32,7 @@
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/search-(7TV)">search</a>
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/previewcosmetic-(7TV)">previewcosmetic</a>
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/7tvemotes">7tvemotes</a>
+* <a href="https://github.com/Xslash58/TurtegBot/wiki/7tvsa">7tvsa</a>
 
 ## ❓Support
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/report">report</a>
