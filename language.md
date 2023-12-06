@@ -15,3 +15,6 @@ lang
 * en-US (English)
 * pl-PL (Polish)
 * uk-UA (Ukrainian)
+* es-419 (Spanish, Latin America)
+* it-IT (Italian)
+* pt-BR (Portuguese, Brazilian)
