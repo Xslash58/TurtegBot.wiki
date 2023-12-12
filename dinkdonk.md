@@ -2,7 +2,7 @@
 Ping everyone in chat
 
 ## Usage
-#dinkdonk
+#dinkdonk [message]
 
 ## Required role
 Moderator, Broadcaster
