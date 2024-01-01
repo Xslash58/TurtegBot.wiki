@@ -1,13 +1,8 @@
 # Available commands
 
-## ❄ XMAS EVENT - LIMITED TIME
-* <a href="https://github.com/Xslash58/TurtegBot/wiki/gifts">gifts</a>
-* <a href="https://github.com/Xslash58/TurtegBot/wiki/gift">gift</a>
-* <a href="https://github.com/Xslash58/TurtegBot/wiki/topgifters">topgifters</a>
-
 ## 🐢Economy
 
-* <a href="https://github.com/Xslash58/TurtegBot/wiki/turtle">turtle❄</a>
+* <a href="https://github.com/Xslash58/TurtegBot/wiki/turtle">turtle</a>
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/turtles">turtles</a>
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/cooldownreset">cooldownreset</a>
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/give">give</a>
