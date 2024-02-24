@@ -10,6 +10,9 @@
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/leaderboard">leaderboard</a>
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/loserboard">loserboard</a>
 
+## <img src="https://static-cdn.jtvnw.net/badges/v1/5527c58c-fb7d-422d-b71b-f309dcb85cc1/3" width="24" height="24"> Broadcaster
+* <a href="https://github.com/Xslash58/TurtegBot/wiki/setpower">setpower</a>
+
 ## <img src="https://static-cdn.jtvnw.net/badges/v1/3267646d-33f0-4b17-b3df-f923a41db1d0/3" width="24" height="24"> Moderation
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/prefix">prefix</a>
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/pyramid">pyramid</a>
@@ -81,5 +84,16 @@
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/gannounce">gannounce</a>
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/join-staff">join</a>
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/part-staff">part</a>
+* <a href="https://github.com/Xslash58/TurtegBot/wiki/setturtles">setturtles</a>
+* <a href="https://github.com/Xslash58/TurtegBot/wiki/twitchid">twitchid</a>
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/reload">reload</a>
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/whatbanned">whatbanned</a>
+* <a href="https://github.com/Xslash58/TurtegBot/wiki/outage">outage</a>
+* <a href="https://github.com/Xslash58/TurtegBot/wiki/hasoptout">hasoptout</a>
+* <a href="https://github.com/Xslash58/TurtegBot/wiki/setrole">setrole</a>
+* <a href="https://github.com/Xslash58/TurtegBot/wiki/evalsql">evalsql</a>
+* <a href="https://github.com/Xslash58/TurtegBot/wiki/bannedwords">bannedwords</a>
+* <a href="https://github.com/Xslash58/TurtegBot/wiki/sudo">sudo</a>
+* <a href="https://github.com/Xslash58/TurtegBot/wiki/send">send</a>
+* <a href="https://github.com/Xslash58/TurtegBot/wiki/7tvoutage">7tvoutage</a>
+* <a href="https://github.com/Xslash58/TurtegBot/wiki/ticket">ticket</a>
