@@ -1,3 +1,4 @@
+## This wiki is updated when I feel like it, you can find an up-to-date command list on [WIP TurtegBot Website](https://turtegbot.duckdns.org/commands)
 # Available commands
 
 ## 🐢Economy
@@ -12,6 +13,10 @@
 
 ## <img src="https://static-cdn.jtvnw.net/badges/v1/5527c58c-fb7d-422d-b71b-f309dcb85cc1/3" width="24" height="24"> Broadcaster
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/setpower">setpower</a>
+* <a href="https://github.com/Xslash58/TurtegBot/wiki/mod">mod</a>
+* <a href="https://github.com/Xslash58/TurtegBot/wiki/vip">vip</a>
+* <a href="https://github.com/Xslash58/TurtegBot/wiki/settitle">settitle</a>
+* <a href="https://github.com/Xslash58/TurtegBot/wiki/setgame">setgame</a>
 
 ## <img src="https://static-cdn.jtvnw.net/badges/v1/3267646d-33f0-4b17-b3df-f923a41db1d0/3" width="24" height="24"> Moderation
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/prefix">prefix</a>
@@ -66,6 +71,12 @@
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/uptime">uptime</a>
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/about">about</a>
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/randomline">randomline</a>
+* <a href="https://github.com/Xslash58/TurtegBot/wiki/firstline">firstline</a>
+* <a href="https://github.com/Xslash58/TurtegBot/wiki/version">version</a>
+* <a href="https://github.com/Xslash58/TurtegBot/wiki/randomsentence">randomsentence</a>
+* <a href="https://github.com/Xslash58/TurtegBot/wiki/chatters">chatters</a>
+* <a href="https://github.com/Xslash58/TurtegBot/wiki/sa">sa</a>
+* <a href="https://github.com/Xslash58/TurtegBot/wiki/gpt">gpt</a>
 
 ## <img src="https://cdn.frankerfacez.com/emote/218530/4" width="28" height="24"> Data Commands
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/founders">founders</a>
