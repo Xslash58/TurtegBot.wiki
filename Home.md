@@ -4,9 +4,8 @@
 ## 🐢Economy
 
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/turtle">turtle</a>
-* <a href="https://github.com/Xslash58/TurtegBot/wiki/turtles">turtles</a>
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/cooldownreset">cooldownreset</a>
-* <a href="https://github.com/Xslash58/TurtegBot/wiki/give">give</a>
+* Yes, the 'give' command is gone
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/bet">bet</a>
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/leaderboard">leaderboard</a>
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/loserboard">loserboard</a>
