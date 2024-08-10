@@ -9,6 +9,8 @@
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/bet">bet</a>
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/leaderboard">leaderboard</a>
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/loserboard">loserboard</a>
+* <a href="https://github.com/Xslash58/TurtegBot/wiki/redeem">redeem</a>
+* <a href="https://github.com/Xslash58/TurtegBot/wiki/rank">rank</a>
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/duel">duel</a>
 
 ## <img src="https://static-cdn.jtvnw.net/badges/v1/5527c58c-fb7d-422d-b71b-f309dcb85cc1/3" width="24" height="24"> Broadcaster
@@ -31,6 +33,8 @@
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/unban">unban</a>
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/ignorecmd">ignorecmd</a>
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/unignorecmd">unignorecmd</a>
+* <a href="https://github.com/Xslash58/TurtegBot/wiki/unignorecmd">command</a>
+* <a href="https://github.com/Xslash58/TurtegBot/wiki/unignorecmd">config</a>
 
 ## <img src="https://avatars.githubusercontent.com/u/79559531?s=280&v=4" width="24" height="24"> 7TV
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/add-(7TV)">add</a>
@@ -43,6 +47,7 @@
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/previewcosmetic-(7TV)">previewcosmetic</a>
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/7tvemotes">7tvemotes</a>
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/7tvsa">7tvsa</a>
+* <a href="https://github.com/Xslash58/TurtegBot/wiki/7tvsa">7tveditorof</a>
 
 ## ❓Support
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/report">report</a>
