@@ -10,7 +10,7 @@
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/leaderboard">leaderboard</a>
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/loserboard">loserboard</a>
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/redeem">redeem</a>
-* <a href="https://github.com/Xslash58/TurtegBot/wiki/rank">rank</a>
+* <a href="https://github.com/Xslash58/TurtegBot/wiki/turtles">rank</a>
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/duel">duel</a>
 
 ## <img src="https://static-cdn.jtvnw.net/badges/v1/5527c58c-fb7d-422d-b71b-f309dcb85cc1/3" width="24" height="24"> Broadcaster
