@@ -33,8 +33,8 @@
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/unban">unban</a>
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/ignorecmd">ignorecmd</a>
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/unignorecmd">unignorecmd</a>
-* <a href="https://github.com/Xslash58/TurtegBot/wiki/unignorecmd">command</a>
-* <a href="https://github.com/Xslash58/TurtegBot/wiki/unignorecmd">config</a>
+* <a href="https://github.com/Xslash58/TurtegBot/wiki/command">command</a>
+* <a href="https://github.com/Xslash58/TurtegBot/wiki/config">config</a>
 
 ## <img src="https://avatars.githubusercontent.com/u/79559531?s=280&v=4" width="24" height="24"> 7TV
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/add-(7TV)">add</a>
