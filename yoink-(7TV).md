@@ -1,9 +1,9 @@
 ## Description
 Adds specified emotes from another channel.<br>
-'#autoalias' will automatically alias emotes
+'#noalias' won't automatically alias emotes
 
 ## Usage
-#yoink (emote) [emote] [...] #(channel) [#autoalias]
+#yoink (emote) [emote] [...] #(channel) [#noalias]
 
 ## Required role
 7TV Editor (7TV)
