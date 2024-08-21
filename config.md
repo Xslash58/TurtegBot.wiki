@@ -6,6 +6,9 @@ Customize bot behaviour
 
 ## Options
 - `offline-mode`: `boolean`
+- `gpt-bannedwords`: `boolean`
+- `gpt-disablehistory`: `boolean`
+- `disableglobalpower`: `boolean`
 
 ## Required power
 5 (Twitch Moderator)
