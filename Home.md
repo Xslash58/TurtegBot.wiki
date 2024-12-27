@@ -1,4 +1,4 @@
-# ❗This wiki is updated when I feel like it, you can find an up-to-date command list on [WIP TurtegBot Website](https://turtegbot.duckdns.org/commands)
+# You can also check [WIP TurtegBot Website](https://turtegbot.duckdns.org/commands)
 # Available commands
 
 ## ❄️XMAS EVENT (limited time)
