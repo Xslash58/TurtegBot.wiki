@@ -9,6 +9,11 @@
 <br><br>You can aquire gifts from collecting turtles (10% chance).
 <br>Commands with '❄️' means they were updated for this event
 
+## NEW!
+
+* <a href="https://github.com/Xslash58/TurtegBot/wiki/7tvsetbadge">setbadge</a>
+* <a href="https://github.com/Xslash58/TurtegBot/wiki/7tvsetpaint">setpaint</a>
+
 ## 🐢Economy
 
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/turtle">turtle</a> ❄️
@@ -55,6 +60,8 @@
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/7tvemotes">7tvemotes</a>
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/7tvsa">7tvsa</a>
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/7tveditorof">7tveditorof</a>
+* <a href="https://github.com/Xslash58/TurtegBot/wiki/7tvsetbadge">setbadge</a>
+* <a href="https://github.com/Xslash58/TurtegBot/wiki/7tvsetpaint">setpaint</a>
 
 ## ❓Support
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/report">report</a>
