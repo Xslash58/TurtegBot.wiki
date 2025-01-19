@@ -1,14 +1,6 @@
 # You can also check [WIP TurtegBot Website](https://turtegbot.duckdns.org/commands)
 # Available commands
 
-## ❄️XMAS EVENT (limited time)
-* ❄️ <a href="https://github.com/Xslash58/TurtegBot/wiki/gift">gift</a>
-* ❄️ <a href="https://github.com/Xslash58/TurtegBot/wiki/gifts">gifts</a>
-* ❄️ <a href="https://github.com/Xslash58/TurtegBot/wiki/topgifters">topgifters</a>
-* ❄️ <a href="https://github.com/Xslash58/TurtegBot/wiki/give">give</a>
-<br><br>You can aquire gifts from collecting turtles (10% chance).
-<br>Commands with '❄️' means they were updated for this event
-
 ## NEW!
 
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/7tvsetbadge">setbadge</a>
@@ -16,12 +8,12 @@
 
 ## 🐢Economy
 
-* <a href="https://github.com/Xslash58/TurtegBot/wiki/turtle">turtle</a> ❄️
+* <a href="https://github.com/Xslash58/TurtegBot/wiki/turtle">turtle</a>
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/cooldownreset">cooldownreset</a>
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/bet">bet</a>
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/leaderboard">leaderboard</a>
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/loserboard">loserboard</a>
-* <a href="https://github.com/Xslash58/TurtegBot/wiki/redeem">redeem</a> ❄️
+* <a href="https://github.com/Xslash58/TurtegBot/wiki/redeem">redeem</a>
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/turtles">rank</a>
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/duel">duel</a>
 
@@ -95,7 +87,7 @@
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/randomsentence">randomsentence</a>
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/chatters">chatters</a>
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/sa">sa</a>
-* <a href="https://github.com/Xslash58/TurtegBot/wiki/gpt">gpt</a> ❄️
+* <a href="https://github.com/Xslash58/TurtegBot/wiki/gpt">gpt</a>
 
 ## <img src="https://cdn.frankerfacez.com/emote/218530/4" width="28" height="24"> Data Commands
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/founders">founders</a>
