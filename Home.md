@@ -3,8 +3,7 @@
 
 ## NEW!
 
-* <a href="https://github.com/Xslash58/TurtegBot/wiki/7tvsetbadge">setbadge</a>
-* <a href="https://github.com/Xslash58/TurtegBot/wiki/7tvsetpaint">setpaint</a>
+* <a href="https://github.com/Xslash58/TurtegBot/wiki/webhook">webhook</a>
 
 ## 🐢Economy
 
@@ -88,6 +87,7 @@
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/chatters">chatters</a>
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/sa">sa</a>
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/gpt">gpt</a>
+* <a href="https://github.com/Xslash58/TurtegBot/wiki/webhook">webhook</a>
 
 ## <img src="https://cdn.frankerfacez.com/emote/218530/4" width="28" height="24"> Data Commands
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/founders">founders</a>
