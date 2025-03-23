@@ -3,6 +3,7 @@
 
 ## NEW!
 
+* <a href="https://github.com/Xslash58/TurtegBot/wiki/rob">rob 🐢</a>
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/webhook">webhook</a>
 
 ## 🐢Economy
@@ -15,6 +16,7 @@
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/redeem">redeem</a>
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/turtles">rank</a>
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/duel">duel</a>
+* <a href="https://github.com/Xslash58/TurtegBot/wiki/rob">rob</a>
 
 ## <img src="https://static-cdn.jtvnw.net/badges/v1/5527c58c-fb7d-422d-b71b-f309dcb85cc1/3" width="24" height="24"> Broadcaster
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/setpower">setpower</a>
