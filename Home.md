@@ -1,4 +1,3 @@
-# You can also check [WIP TurtegBot Website](https://turtegbot.duckdns.org/commands)
 # Available commands
 
 ## NEW!
