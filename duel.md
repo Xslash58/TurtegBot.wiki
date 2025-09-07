@@ -1,6 +1,6 @@
 ## Description
-Duel with someone for you precious turtles.\
-Your opponent has to accept the duel with `#duel accept`, he can also `#duel deny`.\
+Duel with someone for your precious turtles.\
+Your opponent has to accept the duel with `#duel accept`, they can also `#duel deny`.\
 You can cancel your duel with `#duel cancel`
 
 ## Cooldown
