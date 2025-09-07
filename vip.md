@@ -2,7 +2,7 @@
 VIP specific user (optionally for specific time)
 
 ## Usage
-vip (username) (for [time])
+vip (username) [for (time)]
 
 ## Required power
 Broadcaster(10)
