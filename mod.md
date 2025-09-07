@@ -2,7 +2,7 @@
 Mod specific user (optionally for specific time)
 
 ## Usage
-mod (username) (for [time])
+mod (username) [for (time)]
 
 ## Required power
 Broadcaster(10)
