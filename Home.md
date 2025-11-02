@@ -2,7 +2,7 @@
 
 ## NEW!
 
-* <a href="https://github.com/Xslash58/TurtegBot/wiki/createtagset">createtagset</a>
+* <a href="https://github.com/Xslash58/TurtegBot/wiki/7tvcreatetagset">createtagset</a>
 
 ## 🐢Economy
 
@@ -54,7 +54,7 @@
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/7tveditorof">7tveditorof</a>
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/7tvcloneset">cloneset</a>
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/7tvmergesets">mergesets</a>
-* <a href="https://github.com/Xslash58/TurtegBot/wiki/createtagset">createtagset</a>
+* <a href="https://github.com/Xslash58/TurtegBot/wiki/7tvcreatetagset">createtagset</a>
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/7tvsetbadge">setbadge</a>
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/7tvsetpaint">setpaint</a>
 
