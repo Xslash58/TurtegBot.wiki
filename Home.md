@@ -39,7 +39,7 @@
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/command">command</a>
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/config">config</a>
 
-## <img src="https://avatars.githubusercontent.com/u/79559531?s=280&v=4" width="24" height="24"> 7TV
+## <img src="https://cdn.7tv.app/emote/01JTTR1J4HTK35S08H272VCWV3/4x.webp" width="24" height="24"> 7TV
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/add-(7TV)">add</a>
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/remove-(7TV)">remove</a>
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/yoink-(7TV)">yoink</a>
