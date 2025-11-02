@@ -1,6 +1,6 @@
 # Available commands
 
-## NEW!
+## ✨ NEW!
 
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/7tvcreatetagset">createtagset</a>
 
