@@ -98,7 +98,6 @@
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/vips">vips</a>
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/follows">follows</a>
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/role">role</a>
-* <a href="https://github.com/Xslash58/TurtegBot/wiki/emotes">emotes</a>
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/user">user</a>
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/accountage">accountage</a>
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/title">title</a>
