@@ -66,6 +66,7 @@
 ## <img src="https://cdn.7tv.app/emote/60b01fc5aecc11e86c42502a/4x.webp" width="24" height="24"> All Commands
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/afk">afk</a>
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/resumeafk">resumeafk</a>
+* <a href="https://github.com/Xslash58/TurtegBot/wiki/remind">remind</a>
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/pingme">pingme</a>
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/random">random</a>
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/google">google</a>
