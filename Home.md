@@ -3,6 +3,7 @@
 ## ✨ NEW!
 
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/translate">translate</a>
+* <a href="https://github.com/Xslash58/TurtegBot/wiki/unset">unset</a>
 
 ## 🐢Economy
 
@@ -94,6 +95,7 @@
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/webhook">webhook</a>
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/block">block</a>
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/translate">translate</a>
+* <a href="https://github.com/Xslash58/TurtegBot/wiki/unset">unset</a>
 
 ## <img src="https://cdn.frankerfacez.com/emote/218530/4" width="28" height="24"> Data Commands
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/founders">founders</a>
