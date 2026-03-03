@@ -2,8 +2,8 @@
 
 ## ✨ NEW!
 
-* <a href="https://github.com/Xslash58/TurtegBot/wiki/translate">translate</a>
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/unset">unset</a>
+* <a href="https://github.com/Xslash58/TurtegBot/wiki/translate">translate</a>
 
 ## 🐢Economy
 
