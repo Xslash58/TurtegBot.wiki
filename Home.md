@@ -2,7 +2,8 @@
 
 ## ✨ NEW!
 
-* <a href="https://github.com/Xslash58/TurtegBot/wiki/take">take</a>
+* <a href="https://github.com/Xslash58/TurtegBot/wiki/fit">fit</a>
+* <a href="https://github.com/Xslash58/TurtegBot/wiki/unset">unset</a>
 
 ## 🐢Economy
 
@@ -56,6 +57,7 @@
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/7tvcreatetagset">createtagset</a>
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/7tvsetbadge">setbadge</a>
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/7tvsetpaint">setpaint</a>
+* <a href="https://github.com/Xslash58/TurtegBot/wiki/fit">fit</a>
 
 ## ❓Support
 * <a href="https://github.com/Xslash58/TurtegBot/wiki/report">report</a>
